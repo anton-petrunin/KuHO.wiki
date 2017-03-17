@@ -1,5 +1,8 @@
 # Кинозал
 
+## Суббота, 18 марта, начало в 19:30 (жёстко)
+* [The Lobster.](https://ru.wikipedia.org/wiki/%D0%9B%D0%BE%D0%B1%D1%81%D1%82%D0%B5%D1%80_(%D1%84%D0%B8%D0%BB%D1%8C%D0%BC))
+
 ## Суббота, 4 марта, начало в 19:30 (жёстко)
 * [L'écume des jours.](https://ru.wikipedia.org/wiki/%D0%9F%D0%B5%D0%BD%D0%B0_%D0%B4%D0%BD%D0%B5%D0%B9_(%D1%84%D0%B8%D0%BB%D1%8C%D0%BC,_2013))
 
