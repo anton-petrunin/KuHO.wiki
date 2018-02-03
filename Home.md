@@ -1,6 +1,6 @@
 # Кинозал
-## Суббота, 3 февраля, начало в 19:30 (жёстко)
-* [Les Quatre cent coups](https://ru.wikipedia.org/wiki/Четыреста_ударов)
+## <del>Суббота, 3 февраля, начало в 19:30 (жёстко)</del>
+* <del>[Les Quatre cent coups](https://ru.wikipedia.org/wiki/Четыреста_ударов)</del>
 
 ## Суббота, 13 января, начало в 19:30 (жёстко)
 * [Fehér isten](https://ru.wikipedia.org/wiki/Белый_Бог)
