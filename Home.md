@@ -1,4 +1,8 @@
 # Кинозал
+
+## Воскресенье, 9 сентября, начало в 19:15 (жёстко)
+* [Свободное плавание](https://ru.wikipedia.org/wiki/Свободное_плавание)
+
 ## <del>Суббота, 3 февраля, начало в 19:30 (жёстко)</del>
 * <del>[Les Quatre cent coups](https://ru.wikipedia.org/wiki/Четыреста_ударов)</del>
 
@@ -9,7 +13,7 @@
 * [Delicatessen](https://ru.wikipedia.org/wiki/Деликатесы_(фильм))
 
 ## Суббота, 8 апреля, начало в 19:30 (жёстко)
-* [Hotel Lux.](https://ru.wikipedia.org/wiki/Отель_Люкс)
+* [Hotel Lux](https://ru.wikipedia.org/wiki/Отель_Люкс)
 
 ## Суббота, 18 марта, начало в 19:30 (жёстко)
 * [The Lobster](https://ru.wikipedia.org/wiki/Лобстер_(фильм))
